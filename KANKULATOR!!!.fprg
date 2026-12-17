@@ -1,0 +1,227 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="KANKULATOR!!!"/>
+        <attribute name="authors" value="Hadichabegim"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 09:54:37 "/>
+        <attribute name="created" value="SGFkaWNoYWJlZ2ltO0xBUFRPUC1VSEhITExSTjsyMDI2LTEyLTA4OyIwMTowODoyOSAiOzM1MDg="/>
+        <attribute name="edited" value="SGFkaWNoYWJlZ2ltO0xBUFRPUC1VSEhITExSTjsyMDI2LTEyLTA5OyIwOTo1NDozNyAiOzI7MzYyNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="b" type="Real" array="False" size=""/>
+            <declare name="natija" type="Real" array="False" size=""/>
+            <declare name="tanlov" type="Integer" array="False" size=""/>
+            <declare name="M" type="Real" array="False" size=""/>
+            <declare name="xato" type="Boolean" array="False" size=""/>
+            <declare name="Ammallarsoni" type="Integer" array="False" size=""/>
+            <declare name="Xatolarsoni" type="Integer" array="False" size=""/>
+            <declare name="Engkattasoni" type="Real" array="False" size=""/>
+            <declare name="Birinchi" type="Integer" array="False" size=""/>
+            <declare name="r" type="Real" array="False" size=""/>
+            <declare name="&#1053;&#1086;&#1076;, &#1053;&#1086;&#1082;" type="Integer" array="False" size=""/>
+            <declare name="a0, b0" type="Integer" array="False" size=""/>
+            <declare name="qoldiq" type="Integer" array="False" size=""/>
+            <assign variable="M" expression="0"/>
+            <assign variable="Ammallarsoni" expression="0"/>
+            <assign variable="Engkattasoni" expression="0"/>
+            <assign variable="Birinchi" expression="0"/>
+            <do expression="tanlov !=0">
+                <output expression="&quot;Qo&#8216;shish a + b&quot;" newline="True"/>
+                <output expression="&quot;Ayirish a &#8722; b&quot;" newline="True"/>
+                <output expression="&quot;Ko&#8216;paytirish a &#215; b&quot;" newline="True"/>
+                <output expression="&quot;Bo&#8216;lish a &#247; b&quot;" newline="True"/>
+                <output expression="&quot;Daraja a&#8319;&quot;" newline="True"/>
+                <output expression="&quot;Kvadrat ildiz &#8730;a&quot;" newline="True"/>
+                <output expression="&quot;Faktorial n!&quot;" newline="True"/>
+                <output expression="&quot;div va mod&quot;" newline="True"/>
+                <output expression="&quot;&#1053;&#1054;&#1044; va &#1053;&#1054;&#1050;&quot;" newline="True"/>
+                <output expression="&quot;Foiz: a sonining p foizi&quot;" newline="True"/>
+                <output expression="&quot;Chiqish va statistika&quot;" newline="True"/>
+                <input variable="tanlov"/>
+                <if expression="tanlov &lt; 0 Or tanlov &gt; 10">
+                    <then>
+                        <output expression="&quot;Bunday amal yo&#8216;q, qayta kiriting&quot;" newline="True"/>
+                        <input variable="tanlov"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="tanlov == 1">
+                    <then>
+                        <output expression="&quot;xato&quot;" newline="True"/>
+                        <assign variable="xato" expression="false"/>
+                        <input variable="a"/>
+                        <input variable="b"/>
+                        <assign variable="natija" expression="a+b"/>
+                    </then>
+                    <else>
+                        <if expression="tanlov == 2">
+                            <then>
+                                <output expression="&quot;xato&quot;" newline="True"/>
+                                <assign variable="xato" expression="false"/>
+                                <input variable="a"/>
+                                <input variable="b"/>
+                                <assign variable="natija" expression="a-b"/>
+                            </then>
+                            <else>
+                                <if expression="tanlov == 3">
+                                    <then>
+                                        <output expression="&quot;xato&quot;" newline="True"/>
+                                        <assign variable="xato" expression="false"/>
+                                        <input variable="a"/>
+                                        <input variable="b"/>
+                                        <assign variable="natija" expression="a*b"/>
+                                    </then>
+                                    <else>
+                                        <if expression="tanlov == 4">
+                                            <then>
+                                                <output expression="&quot;xato&quot;" newline="True"/>
+                                                <assign variable="xato" expression="false"/>
+                                                <input variable="a"/>
+                                                <input variable="b"/>
+                                                <assign variable="natija" expression="a/b"/>
+                                                <if expression="b==0">
+                                                    <then>
+                                                        <output expression="&quot;nolga bo'lish mumkin emas!&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <output expression="a/b" newline="True"/>
+                                                        <assign variable="natija" expression="a/b"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <if expression="tanlov==5">
+                                                    <then>
+                                                        <output expression="&quot;xato&quot;" newline="True"/>
+                                                        <assign variable="xato" expression="false"/>
+                                                        <input variable="a"/>
+                                                        <if expression="b &lt; 0 or Int(b) !=b">
+                                                            <then>
+                                                                <assign variable="xato" expression="false"/>
+                                                                <assign variable="natija" expression="1"/>
+                                                                <for variable="i" start="1" end="a" direction="inc" step="1">
+                                                                    <assign variable="natija" expression="natija*1"/>
+                                                                    <output expression="natija" newline="True"/>
+                                                                </for>
+                                                            </then>
+                                                            <else/>
+                                                        </if>
+                                                    </then>
+                                                    <else>
+                                                        <if expression="tanlov==6">
+                                                            <then>
+                                                                <output expression="&quot;xato&quot;" newline="True"/>
+                                                                <assign variable="xato" expression="false"/>
+                                                                <input variable="a"/>
+                                                                <if expression="a &lt; 0">
+                                                                    <then>
+                                                                        <output expression="&quot;xato&quot;" newline="True"/>
+                                                                        <assign variable="xato" expression="true"/>
+                                                                    </then>
+                                                                    <else>
+                                                                        <assign variable="natija" expression="Sqrt(a)"/>
+                                                                    </else>
+                                                                </if>
+                                                            </then>
+                                                            <else>
+                                                                <if expression="tanlov==7">
+                                                                    <then>
+                                                                        <assign variable="xato" expression="false"/>
+                                                                        <input variable="a"/>
+                                                                        <if expression="a &lt; 0 Or a &gt; 20 Or Int(a) != a">
+                                                                            <then>
+                                                                                <output expression="&quot;xato&quot;" newline="True"/>
+                                                                                <assign variable="xato" expression="true"/>
+                                                                            </then>
+                                                                            <else>
+                                                                                <assign variable="natija" expression="1"/>
+                                                                                <for variable="i" start="1" end="a" direction="inc" step="1">
+                                                                                    <assign variable="natija" expression="natija*i"/>
+                                                                                </for>
+                                                                            </else>
+                                                                        </if>
+                                                                    </then>
+                                                                    <else>
+                                                                        <if expression="tanlov==8">
+                                                                            <then>
+                                                                                <assign variable="xato" expression="false"/>
+                                                                                <input variable="a"/>
+                                                                                <input variable="b"/>
+                                                                                <if expression="b==0">
+                                                                                    <then>
+                                                                                        <output expression="&quot;xato&quot;" newline="True"/>
+                                                                                        <assign variable="xato" expression="true"/>
+                                                                                    </then>
+                                                                                    <else>
+                                                                                        <assign variable="natija" expression="Int(a / b)"/>
+                                                                                        <assign variable="qoldiq" expression="a%b"/>
+                                                                                        <output expression="&quot;div = &quot; &amp; natija" newline="True"/>
+                                                                                        <output expression="&quot;mod = &quot; % qoldiq" newline="True"/>
+                                                                                    </else>
+                                                                                </if>
+                                                                            </then>
+                                                                            <else>
+                                                                                <if expression="tanlov==9">
+                                                                                    <then>
+                                                                                        <assign variable="xato" expression="false"/>
+                                                                                        <input variable="a"/>
+                                                                                        <input variable="b"/>
+                                                                                        <assign variable="a0" expression="a"/>
+                                                                                        <assign variable="b0" expression="b"/>
+                                                                                        <if expression="a &lt;= 0 or b &lt;=0">
+                                                                                            <then>
+                                                                                                <output expression="&quot;xato&quot;" newline="True"/>
+                                                                                                <assign variable="xato" expression="true"/>
+                                                                                            </then>
+                                                                                            <else>
+                                                                                                <while expression="b !=0">
+                                                                                                    <assign variable="r" expression="a % b"/>
+                                                                                                    <assign variable="a" expression="b"/>
+                                                                                                    <assign variable="b" expression="r"/>
+                                                                                                </while>
+                                                                                                <assign variable="&#1053;&#1086;&#1076;" expression="a"/>
+                                                                                                <assign variable="natija" expression="a0 * b0 / &#1053;&#1086;&#1076;"/>
+                                                                                                <output expression="&quot;&#1053;&#1086;&#1082; = &quot; &amp; natija" newline="True"/>
+                                                                                                <output expression="&quot;&#1053;&#1086;&#1076; = &quot; &amp; &#1053;&#1086;&#1076;" newline="True"/>
+                                                                                            </else>
+                                                                                        </if>
+                                                                                    </then>
+                                                                                    <else>
+                                                                                        <if expression="tanlov==10">
+                                                                                            <then>
+                                                                                                <assign variable="xato" expression="false"/>
+                                                                                                <input variable="a"/>
+                                                                                                <input variable="b"/>
+                                                                                                <assign variable="natija" expression="a * b / 100"/>
+                                                                                            </then>
+                                                                                            <else/>
+                                                                                        </if>
+                                                                                    </else>
+                                                                                </if>
+                                                                            </else>
+                                                                        </if>
+                                                                    </else>
+                                                                </if>
+                                                            </else>
+                                                        </if>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+            <output expression="&quot;Jami bajarilgan amallar: &quot; &amp; Ammallarsoni" newline="True"/>
+            <output expression="&quot;Xatolar soni: &quot; &amp; Xatolarsoni" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
